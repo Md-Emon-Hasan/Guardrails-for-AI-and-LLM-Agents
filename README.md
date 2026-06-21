@@ -1,7 +1,7 @@
 # Guardrails for AI & LLM Agents
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/87b8de78-7180-466f-aefa-095534567c07" width="100%" alt="Deep Agents and Sub Agents" />
+  <img src="https://github.com/user-attachments/assets/5a00d0b4-c15c-4b5d-85d2-dbb269d607ce" width="100%" alt="Deep Agents and Sub Agents" />
 </p>
 
 A hands-on study project where I learned and explored how to make Large Language Model (LLM) agents safe, private, and production-ready using **guardrails**. The repository contains a single, end-to-end Jupyter notebook that builds every major class of guardrail from scratch on the **Groq API** through the **LangChain middleware system**.
@@ -95,8 +95,8 @@ list at the Groq documentation and update the string in the setup section.
 ### Installation
 
 ```bash
-git clone https://github.com/Md-Emon-Hasan/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Md-Emon-Hasan/Guardrails-for-AI-and-LLM-Agents.git
+cd Guardrails-for-AI-and-LLM-Agents
 
 python -m venv venv
 source venv/bin/activate        # on Windows: venv\Scripts\activate
